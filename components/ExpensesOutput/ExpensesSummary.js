@@ -17,7 +17,7 @@ const styles = StyleSheet.create({
   container: {
     padding: 8,
     backgroundColor: GlobalStyles.colors.primary50,
-    borderRadius: "row",
+    borderRadius: 6,
     flexDirection: "row",
     justifyContent: "space-between",
     alignItems: "center",
